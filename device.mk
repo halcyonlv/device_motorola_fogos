@@ -22,8 +22,8 @@ PRODUCT_SHIPPING_API_LEVEL := 33
 # Motorola Framework
 $(call inherit-product, $(LOCAL_PATH)/moto-framework/moto-framework.mk)
 
-# Motorola Camera
-$(call inherit-product, vendor/motorola/camera/camera.mk)
+# Motorola Camera (include packages/blobs without mutating frameworks/av)
+$(call inherit-product, $(LOCAL_PATH)/camera/motcamera.mk)
 
 # Permissions
 PRODUCT_COPY_FILES += \
@@ -52,7 +52,6 @@ PRODUCT_PACKAGES += \
 
 # Camera
 $(call soong_config_set,libcameraservice,ext_lib,//$(LOCAL_PATH):libcameraservice_extension.fogos)
-$(call soong_config_set_bool,libcameraservice,ignore_shutter_order,true)
 PRODUCT_PACKAGES += libcamera2ndk_vendor
 
 # Audio
