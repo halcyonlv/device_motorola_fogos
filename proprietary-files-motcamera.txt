@@ -1,0 +1,25 @@
+# Moto Camera blobs from project-moon-gazer/vendor_motorola_camera
+# Revision: fb03fac400bf02723a4b1fa7ff46bafdfb8cb65f
+# Extract with --only-target --section "Moto Camera" <camera repo>/proprietary.
+# Keep Motorola signatures and the existing APK/JAR bytes unchanged.
+
+# Moto Camera
+product/app/MotCamera3AI/MotCamera3AI.apk;PRESIGNED|fa2150888c2b593e387b278ce5e78da5ff10788f
+product/etc/MotoDesktopAppConfig/com.motorola.camera3.desktop-config.xml|f348393e1274efb3a3ade46ce392707eb6cd756c
+product/etc/init/init.motcamera3.lens.rc|293260214b3b60496fb61709276295f17036f506
+product/etc/permissions/com.motorola.camera3.content.ai.xml|261f857c62c97286f492b3f5c69ff11226a06af0
+product/etc/permissions/com.motorola.camera3.fogos.xml|5d69b81d7c147bec3bed42bfdaf70441fa5035ac
+product/etc/permissions/com.motorola.camera3.lens.xml|7dfafac8d89447a1e0bc93fd5cea5ca6e5c20bee
+product/etc/permissions/com.motorola.camera3.xml|0d383cbc8f265d80e4f08c9bb9ecefe321a29a7d
+product/etc/permissions/com.motorola.moto-uirefresh.xml|a5c91ea6d99ad0d14e6e13000516c89098621837
+product/etc/permissions/deviceowner-configuration-com.motorola.camera3.xml|190b3ce907c094a030c515895e21c6afcecbafc4
+product/etc/permissions/privapp-permissions-com.motorola.camera3.xml|b759bdaf7baca0dcc8ee5e1d1faf51c78d43c4a1
+product/etc/sysconfig/hiddenapi-whitelist-com.motorola.camera3.xml|d99de1fb201aa63d9d543a41104013989fc84dc9
+product/etc/sysconfig/initial-package-stopped-states-com.motorola.camera3.xml|237a3f8bcb2d0ecd051d4fc97238198e052ad496
+product/overlay/MotoSettingsProviderOverlayDPPCamera.apk:product/app/MotoSettingsProviderOverlayDPPCamera/MotoSettingsProviderOverlayDPPCamera.apk|327633d4d4a9be336aee5d0afb632aa4eeb66fbe
+product/priv-app/MotCamera4/MotCamera4.apk;PRESIGNED;OVERRIDES=Aperture,Camera,Camera2,GoogleCameraGo,GCamGOPrebuilt|c3484e2531f99c28b8b685a7dddb0c0735df5c0b
+system/app/MotoSignature2App/MotoSignature2App.apk;PRESIGNED|ab581a1ac669e628eae3cb371be3117b9ea9a869
+system/app/MotoSignatureApp/MotoSignatureApp.apk;PRESIGNED|ef13075d2fe303db42d61a2cd4a58f742c3fd89e
+system/etc/permissions/com.motorola.motosignature.xml|657458b1f279e2158db87925dcd518d48f9afcf7
+system/framework/com.motorola.motosignature.jar|107db701030bbb1b701c409c09d20872c040679c
+system_ext/bin/motsettings|629acaf083fb5fb9ea171c8e87115918043cae90

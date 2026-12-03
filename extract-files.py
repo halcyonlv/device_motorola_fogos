@@ -84,5 +84,8 @@ module = ExtractUtilsModule(
     skip_main_proprietary_file=os.environ.get('SM6375_BLOB_SOURCE') == 'malmo',
 )
 
+# Pinned camera APKs and support files are independent of the stock vendor dump.
+module.add_proprietary_file('proprietary-files-motcamera.txt')
+
 if __name__ == '__main__':
     ExtractUtils.device_with_common(module, 'sm6375-common', module.vendor).run()
