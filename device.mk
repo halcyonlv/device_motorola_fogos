@@ -52,6 +52,7 @@ PRODUCT_PACKAGES += \
 
 # Camera
 $(call soong_config_set,libcameraservice,ext_lib,//$(LOCAL_PATH):libcameraservice_extension.fogos)
+$(call soong_config_set_bool,libcameraservice,ignore_shutter_order,true)
 PRODUCT_PACKAGES += libcamera2ndk_vendor
 
 # Audio
